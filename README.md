@@ -1,6 +1,6 @@
 # Hi, I'm Vivek Zinzuvadiya (Zinzuvadiya Vivek) 👋
 
-Freelance **Web Developer**, **Flutter & Android App Developer**, and **Published Author** based in **Rajkot, Gujarat, India** — building fast websites, e-commerce stores, interactive 3D storefronts, and offline-first mobile apps for clients worldwide.
+Freelance **Website Developer**, **Flutter & Android App Developer**, **Video Editor**, and **Graphic Designer** based in **Rajkot, Gujarat, India** — building fast websites, e-commerce stores, interactive 3D storefronts, offline-first mobile apps, and short-form video reels & showreels for clients worldwide.
 
 - 🌐 **Official Portfolio:** https://vivekzinzuvadiya.web.app/
 - 📸 **Instagram:** https://www.instagram.com/vivekzinzuvadiyaa/ (`@vivekzinzuvadiyaa`)
@@ -27,17 +27,17 @@ Freelance **Web Developer**, **Flutter & Android App Developer**, and **Publishe
 - **Zamkudi Handicrafts App** — B2B wholesale & retail mobile shopping app
 - **Zamkudi Master** — Store architecture & merchant management hub
 
-### 3. [Published Author & Books](https://vivekzinzuvadiya.web.app/author/)
-- ***AI Master Book*** (March 2026) — 10-chapter guide on AI, prompting, automation & monetization
-- ***The Student Side-Hustle Survival Guide*** (April 2026) — 15-chapter playbook on student entrepreneurship
-- ***Bowen's Busy Boots*** (January 2026) — Illustrated children's storybook
+### 3. [Video & Design](https://vivekzinzuvadiya.web.app/video-design/)
+- **6 Web-Optimized Video Editing Reels & Showreels (2026)** — *Bhaskar Creator Showreel*, *Digital Finance Promo*, *Together Forever*, *Dil Yeh Bekaraar*, *Wedding Anniversary Reel*, and *Memories With You*
+- **Graphic Design Showcase** — Brand visuals & design work (coming soon)
 
 ---
 
 ## Tech Stack
+
 `HTML5` · `CSS3` · `JavaScript` · `React` · `Next.js` · `Flutter` · `Dart` · `Android` · `Firebase Hosting` · `Netlify` · `Technical & AI SEO`
 
 ---
 
-> ગુજરાતી: **વિવેક ઝીંઝુવાડિયા** (`ઝીંઝુવાડિયા વિવેક`) · हिन्दी: **विवेक झिंझुवाडिया** (`झिंझुवाडिया विवेक`)  
+> ગુજરાતી: **વિવેક ઝીંઝુવાડિયા** (`ઝીંઝુવાડિયા વિવેક`) · हिन्दी: **विवेक झिंझुवाडिया** (`झिंझुवाडिया विवेक`)
 > Std. 11 Commerce student (92.83% in SSC 2025) · Born 2010 · Rajkot, Gujarat, India.
